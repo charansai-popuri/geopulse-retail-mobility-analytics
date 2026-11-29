@@ -23,3 +23,4 @@
 - 26 Nov: built two dbt models on STORE_VISITS, cannibalization_summary and store_overlap. 25.4% of devices visited more than one store, and the biggest overlap is Stores A and B (1,948 devices, 50.9% of Store A's devices).
 - 27 Nov: documented the dbt models and ticked the cannibalization item in the README. Next: Kepler.gl map in React.
 - 28 Nov: made a Kepler.gl-ready CSV (spatial/make_kepler_csv.py, 72 rows with coordinates and a time column) and previewed the rush-hour pattern on the Kepler.gl demo map.
+- 29 Nov: created the React app (Vite) in web/ and confirmed it runs. Next: add Kepler.gl to it and load the hourly visitor table.
