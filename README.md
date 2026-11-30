@@ -90,3 +90,13 @@ dbt test
 Builds `hourly_footfall`, `peak_vs_night`, `cannibalization_summary` and `store_overlap` in `GEOPULSE_DB.ANALYTICS`.
 You need your own `profiles.yml` in `C:\Users\<you>\.dbt\`. Never commit it.
 
+### 8. Kepler.gl map data and web app
+```
+python spatial\make_kepler_csv.py
+cd web
+npm install
+npm run dev
+```
+`make_kepler_csv.py` writes `data\processed\kepler_hourly_visitors.csv` (store, latitude, longitude, hour, time, unique_visitors), which you can drag onto https://kepler.gl/demo.
+`npm run dev` starts the React app at http://localhost:5173/. Kepler.gl is not added to it yet.
+
