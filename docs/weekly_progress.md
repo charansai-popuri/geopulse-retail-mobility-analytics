@@ -25,3 +25,4 @@
 - 28 Nov: made a Kepler.gl-ready CSV (spatial/make_kepler_csv.py, 72 rows with coordinates and a time column) and previewed the rush-hour pattern on the Kepler.gl demo map.
 - 29 Nov: created the React app (Vite) in web/ and confirmed it runs. Next: add Kepler.gl to it and load the hourly visitor table.
 - 30 Nov: documented the Kepler.gl CSV export and the React app in the README. Week 3 summary: STORE_VISITS tables, dbt cannibalization models (25.4% of devices visit more than one store) and a Kepler.gl preview are done; Kepler.gl inside the React app is next.
+- 2 Dec: installed Kepler.gl 3.3.0-alpha.30, styled-components, redux and react-redux in the React app (web/); npm reported old-package vulnerabilities inside Kepler.gl's dependencies, which I did not auto-fix to avoid breaking the map. Next: show the hourly visitor map in the app.
