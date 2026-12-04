@@ -22,8 +22,8 @@ Python ping generator -> Snowflake (GEOGRAPHY) -> Apache Sedona spatial joins
 - [x] Week 2: dbt hourly unique visitors per store
 - [ ] Mid review: spatial audit and data integrity check
 - [x] Week 3: dbt cannibalization models (devices visiting more than one store, store overlap)
-- [ ] Week 3: Kepler.gl map in React
-- [ ] Week 4: Airflow automation, 3D H3 hexagons, 24-hour animation
+- [x] Week 3: Kepler.gl map (shown on the Kepler.gl demo site with the time slider; React app created and Kepler.gl installed, embedding not done)
+- [ ] Week 4: Airflow automation, 3D H3 hexagons (not built yet); 24-hour animation done in the Kepler.gl time slider
 - [ ] Final: report, PPT, demo
 
 ## How to run
