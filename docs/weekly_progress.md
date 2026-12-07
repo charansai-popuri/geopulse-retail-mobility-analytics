@@ -27,3 +27,5 @@
 - 30 Nov: documented the Kepler.gl CSV export and the React app in the README. Week 3 summary: STORE_VISITS tables, dbt cannibalization models (25.4% of devices visit more than one store) and a Kepler.gl preview are done; Kepler.gl inside the React app is next.
 - 2 Dec: installed Kepler.gl 3.3.0-alpha.30, styled-components, redux and react-redux in the React app (web/); npm reported old-package vulnerabilities inside Kepler.gl's dependencies, which I did not auto-fix to avoid breaking the map. Next: show the hourly visitor map in the app.
 - 3 Dec: wrote docs/demo_script.md (a 5-minute demo plan using the real results). Next: show the hourly visitor map inside the React app.
+- 4 Dec: updated the README status honestly (Kepler.gl map shown on the demo site; embedding in the React app and Airflow are not built). Next: project report and PPT.
+- 7 Dec: started the final deliverables: project report and PPT, built from the real numbers in this repo. Next: rehearse the demo and finish the documentation.
