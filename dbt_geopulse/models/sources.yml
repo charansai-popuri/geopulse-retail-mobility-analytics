@@ -18,3 +18,5 @@ sources:
               - accepted_values:
                   arguments:
                     values: ['A', 'B', 'C']
+      - name: raw_pings
+        description: "All mock GPS pings loaded from the generator."
