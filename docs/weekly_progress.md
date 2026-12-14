@@ -29,3 +29,5 @@
 - 3 Dec: wrote docs/demo_script.md (a 5-minute demo plan using the real results). Next: show the hourly visitor map inside the React app.
 - 4 Dec: updated the README status honestly (Kepler.gl map shown on the demo site; embedding in the React app and Airflow are not built). Next: project report and PPT.
 - 7 Dec: started the final deliverables: project report and PPT, built from the real numbers in this repo. Next: rehearse the demo and finish the documentation.
+- 10 Dec: added the dbt model hex_hourly_visitors (unique visitors per H3 hexagon per hour, resolution 9) built on the raw pings; dbt created the table with 28,328 rows.
+- 14 Dec: added the architecture diagram to the README. Next: project report and PPT.

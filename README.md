@@ -12,6 +12,11 @@ measure real foot traffic around store locations.
 Python ping generator -> Snowflake (GEOGRAPHY) -> Apache Sedona spatial joins
 -> dbt hourly footfall models -> Kepler.gl map -> Airflow daily runs
 
+## Architecture
+![GeoPulse architecture](docs/architecture.jpg)
+
+The diagram was generated from the repository with GitDiagram, so some arrow labels are approximate. `STORE_VISITS` is a Snowflake table created by `sql/03_store_visits.sql`, not a dbt model, and the dotted arrow from the Kepler CSV to the React app is planned, not built.
+
 ## Status
 - [x] Week 1: mock GPS ping generator v1 (commuter routine, 1,000 devices)
 - [x] Week 1: ping validator v1 (12 quality checks)
@@ -20,11 +25,26 @@ Python ping generator -> Snowflake (GEOGRAPHY) -> Apache Sedona spatial joins
 - [x] Week 2: Sedona 500 m catchment join on the small file (matches a plain-Python check)
 - [x] Week 2: catchment join on the 3 million ping file (336 s, no memory errors)
 - [x] Week 2: dbt hourly unique visitors per store
-- [ ] Mid review: spatial audit and data integrity check
+- [x] Mid review: spatial audit and data integrity check
 - [x] Week 3: dbt cannibalization models (devices visiting more than one store, store overlap)
 - [x] Week 3: Kepler.gl map (shown on the Kepler.gl demo site with the time slider; React app created and Kepler.gl installed, embedding not done)
-- [ ] Week 4: Airflow automation, 3D H3 hexagons (not built yet); 24-hour animation done in the Kepler.gl time slider
+- [ ] Week 4: 3D H3 hexagons: dbt model built (28,328 rows), 3D map view not shown yet; Airflow automation not built; 24-hour animation done in the Kepler.gl time slider
 - [ ] Final: report, PPT, demo
+
+## Results
+- 2,984,430 mock pings for 50,000 devices loaded into Snowflake.
+- 500 m catchment join on all pings: 336 s, 4 GB driver memory, no memory errors.
+  Store A 3,829 devices, Store B 3,506, Store C 3,421.
+- Rush hours (8 to 9 and 17 to 18) show about 1,700 unique visitors per hour at
+  Store A against about 355 at night, about 5 times higher.
+- Cannibalization: 25.4% of devices visited more than one store; Stores A and B
+  overlap most (1,948 devices, 50.9% of Store A's devices).
+
+  ## Limits
+- The data is mock, not real devices.
+- Kepler.gl is shown on the Kepler.gl demo site; it is installed in `web/` but not yet embedded in the React app.
+- Airflow automation and 3D H3 hexagons are not built.
+- `npm audit` reports vulnerabilities in old packages inside Kepler.gl's dependencies; they were not auto-fixed to avoid breaking the map.
 
 ## How to run
 ### 1. Generate mock GPS pings
