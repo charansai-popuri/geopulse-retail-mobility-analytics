@@ -12,3 +12,4 @@ data/raw/
 *.p8
 *.pem
 *.key
+data/processed/kepler_*.csv

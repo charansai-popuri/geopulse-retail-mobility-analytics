@@ -13,7 +13,7 @@ Python ping generator -> Snowflake (GEOGRAPHY) -> Apache Sedona spatial joins
 -> dbt hourly footfall models -> Kepler.gl map -> Airflow daily runs
 
 ## Architecture
-![GeoPulse architecture](docs/architecture.jpg)
+![GeoPulse architecture](docs/architecture.png)
 
 The diagram was generated from the repository with GitDiagram, so some arrow labels are approximate. `STORE_VISITS` is a Snowflake table created by `sql/03_store_visits.sql`, not a dbt model, and the dotted arrow from the Kepler CSV to the React app is planned, not built.
 
